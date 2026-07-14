@@ -11,4 +11,3 @@ print(f"Birth year{2026 - age}")
 print(f"You are {age} years old.")
 
 print("Line Added by Amrith")
-
